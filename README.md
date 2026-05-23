@@ -9,13 +9,24 @@
   🎓 Pursuing B.Tech in Computer Science Engineering (IoT).<br>
   🔭 Passionate about Web Development and problem-solving.
 </p>
+
 <h2 align="left">💼 Internship Experience</h2>
+
 <p align="left">
-  🏛️ <b>Summer Research Intern – Maulana Azad National Institute of Technology (MANIT), Bhopal</b><br>
-  📌 Successfully completed an internship focused on practical learning, technical skill development, and project-based exposure.<br>
-  💻 Strengthened knowledge in software development, problem-solving, and implementation of real-world concepts.<br>
-  🤝 Gained valuable experience in teamwork, innovation, and professional work culture.
+  🏛️ <b>Summer Research Intern – Centre of Excellence in Product Design and Smart Manufacturing, MANIT Bhopal</b><br>
+  📌 Designed and developed an AI-powered medical assistant integrated with IoT sensors for real-time patient monitoring.<br>
+  💻 Built an interactive healthcare dashboard with patient registration, vital sign visualization, and emergency alert features.<br>
+  🚀 Achieved 92% prediction accuracy using machine learning models for disease and health analysis.
 </p>
+
+<p align="left">
+  🏥 <b>Web Development Intern – QuickAyur (A Unit of Kriti Hamsa Solutions Pvt. Ltd.)</b><br>
+  📌 Worked on healthcare web applications with frontend development and REST API integration.<br>
+  💻 Built reusable React components and improved application workflow and responsiveness.<br>
+  🤝 Gained hands-on experience with React, Firebase, Git/GitHub, teamwork, and professional development practices.
+</p>
+
+
 
 
 </div>
