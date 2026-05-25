@@ -20,7 +20,7 @@
 </p>
 
 <p align="left">
-  🏥 <b>Web Development Intern – QuickAyur (A Unit of Kriti Hamsa Solutions Pvt. Ltd.)</b><br>
+  🏥 <b><h3>Web Development Intern – QuickAyur (A Unit of Kriti Hamsa Solutions Pvt. Ltd.)</h3>h3</b><br>
   📌 Worked on healthcare web applications with frontend development and REST API integration.<br>
   💻 Built reusable React components and improved application workflow and responsiveness.<br>
   🤝 Gained hands-on experience with React, Firebase, Git/GitHub, teamwork, and professional development practices.
