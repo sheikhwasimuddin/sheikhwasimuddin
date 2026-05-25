@@ -13,14 +13,14 @@
 <h2 align="left">💼 Internship Experience</h2>
 
 <p align="left">
-  🏛️ <b>Summer Research Intern – Centre of Excellence in Product Design and Smart Manufacturing, MANIT Bhopal</b><br>
+<b><h3>Summer Research Intern – Centre of Excellence in Product Design and Smart Manufacturing, MANIT Bhopal</h3></b><br>
   📌 Designed and developed an AI-powered medical assistant integrated with IoT sensors for real-time patient monitoring.<br>
   💻 Built an interactive healthcare dashboard with patient registration, vital sign visualization, and emergency alert features.<br>
   🚀 Achieved 92% prediction accuracy using machine learning models for disease and health analysis.
 </p>
 
 <p align="left">
-  🏥 <b><h3>Web Development Intern – QuickAyur (A Unit of Kriti Hamsa Solutions Pvt. Ltd.)</h3>h3</b><br>
+  <b><h3>Web Development Intern – QuickAyur (A Unit of Kriti Hamsa Solutions Pvt. Ltd.)</h3></b><br>
   📌 Worked on healthcare web applications with frontend development and REST API integration.<br>
   💻 Built reusable React components and improved application workflow and responsiveness.<br>
   🤝 Gained hands-on experience with React, Firebase, Git/GitHub, teamwork, and professional development practices.
