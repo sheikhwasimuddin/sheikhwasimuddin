@@ -4,7 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=F7167A&width=700&lines=Hello!+My+name+is+Sheikh+Wasimuddin;I+love+creating+websites;Exploring+data+structures+and+algorithms;)](https://git.io/typing-svg)
 ---
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sheikhwasimuddin&label=Profile%20Views&color=F7167A&style=for-the-badge" alt="Profile Views" />
+  [![My GitFut card](https://gitfut.com/sheikhwasimuddin.png)](https://gitfut.com/sheikhwasimuddin)
 </p>
 <h2 align="left">About Me</h2>
 <p align="left">
